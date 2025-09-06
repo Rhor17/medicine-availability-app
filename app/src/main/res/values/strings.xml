@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Name -->
+    <string name="app_name">MediFind</string>
+
+    <!-- Main Activity -->
+    <string name="main_title">Find Your Medicine</string>
+    <string name="search_hint">Enter medicine name</string>
+    <string name="search_button">Search Nearby Stores</string>
+    <string name="user_type_patient">Patient - Search for medicines</string>
+    <string name="user_type_store">Store Owner - Manage inventory</string>
+    <string name="login_signup">Login / Sign Up</string>
+
+    <!-- Login Activity -->
+    <string name="login_title">Login</string>
+    <string name="patient_login">Patient Login</string>
+    <string name="store_login">Store Owner Login</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="login_button">Login</string>
+    <string name="signup_button">Create New Account</string>
+    <string name="forgot_password">Forgot Password?</string>
+
+    <!-- Search Activity -->
+    <string name="search_results">Search Results</string>
+    <string name="results_for">Results for: %s</string>
+    <string name="sort_by">Sort by:</string>
+    <string name="filter_results">Filter</string>
+    <string name="no_stores_found">No stores found</string>
+    <string name="try_different_search">Try searching for a different medicine</string>
+    <string name="retry">Try Again</string>
+
+    <!-- Store Item -->
+    <string name="available">Available</string>
+    <string name="limited_stock">Limited Stock</string>
+    <string name="out_of_stock">Out of Stock</string>
+    <string name="call_store">Call Store</string>
+    <string name="view_details">View Details</string>
+    <string name="get_directions">Get Directions</string>
+
+    <!-- Common -->
+    <string name="loading">Loading...</string>
+    <string name="error">Error occurred</string>
+    <string name="success">Success</string>
+    <string name="cancel">Cancel</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+
+    <!-- Permissions -->
+    <string name="location_permission_required">Location permission required</string>
+    <string name="location_permission_denied">Location permission denied</string>
+    <string name="call_permission_required">Phone permission required to make calls</string>
+
+    <!-- Validation Messages -->
+    <string name="username_required">Username is required</string>
+    <string name="password_required">Password is required</string>
+    <string name="medicine_name_required">Please enter medicine name</string>
+    <string name="invalid_credentials">Invalid username or password</string>
+    <string name="signup_success">Account created successfully</string>
+
+    <!-- Features -->
+    <string name="feature_location">Find nearby pharmacies with real-time inventory</string>
+    <string name="feature_price">Compare prices across different stores</string>
+    <string name="feature_contact">Direct contact with pharmacy stores</string>
+
+    <!-- Demo -->
+    <string name="demo_credentials">Demo Credentials</string>
+    <string name="demo_patient">Patient: username → patient1, password → pass123</string>
+    <string name="demo_store">Store: username → store1, password → store123</string>
+</resources>
